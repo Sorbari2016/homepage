@@ -34,3 +34,6 @@ Kindly check out my homepage app
 [Homepage](https://sorbari2016.github.io/home/)
 
 ## Future Refactor / Improvement
+
+- Improve how the images are rendered.
+- Improve the overall responsive design.
