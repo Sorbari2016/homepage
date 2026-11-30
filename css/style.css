@@ -77,7 +77,7 @@ mark {
   z-index: 50;
   border-right: none;
   flex: 0 0 38%;
-  max-width: 420px;
+  max-width: 640px;
   min-width: 260px;
   overflow: hidden;
 }
